@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:stock_symbol",
+ "creation": "2026-07-10 10:58:02.677322",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "stock_symbol",
+  "current_market_price",
+  "column_break_sfei",
+  "shares_quantity",
+  "total_buying_value",
+  "column_break_bvqi",
+  "average_buying_price",
+  "total_current_market_value"
+ ],
+ "fields": [
+  {
+   "fieldname": "stock_symbol",
+   "fieldtype": "Data",
+   "label": "Stock Symbol",
+   "unique": 1
+  },
+  {
+   "fieldname": "current_market_price",
+   "fieldtype": "Currency",
+   "label": "Current Market Price"
+  },
+  {
+   "fieldname": "column_break_sfei",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shares_quantity",
+   "fieldtype": "Int",
+   "label": "Shares Quantity"
+  },
+  {
+   "fieldname": "total_buying_value",
+   "fieldtype": "Currency",
+   "label": "Total Buying Value"
+  },
+  {
+   "fieldname": "column_break_bvqi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "average_buying_price",
+   "fieldtype": "Currency",
+   "label": "Average Buying Price"
+  },
+  {
+   "fieldname": "total_current_market_value",
+   "fieldtype": "Currency",
+   "label": "Current Market Value"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-10 11:09:50.036794",
+ "modified_by": "Administrator",
+ "module": "Personal Finance",
+ "name": "PF Stock Holding",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "stock_symbol"
+}

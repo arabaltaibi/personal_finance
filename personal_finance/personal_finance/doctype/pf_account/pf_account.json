@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:account_name",
+ "creation": "2026-06-07 14:12:41.905885",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "account_name",
+  "opening_balance",
+  "is_active",
+  "column_break_wwqs",
+  "account_type",
+  "current_balance",
+  "section_break_oibu",
+  "asset_breakdowns"
+ ],
+ "fields": [
+  {
+   "fieldname": "account_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Account Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "opening_balance",
+   "fieldtype": "Currency",
+   "label": "Opening Balance"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "column_break_wwqs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_type",
+   "fieldtype": "Select",
+   "label": "Account Type",
+   "options": "Cash\nBank\nProvident Fund\nInvestment\nLoan Receivable\nDigital Wallet\nOther Asset\nJewelry\nLoan Receivable (Given)\nLoan Payable (Taken)\nStock Investment\nPrecious Metals\nReal Estate\nProperty Installment Payable"
+  },
+  {
+   "fieldname": "current_balance",
+   "fieldtype": "Currency",
+   "label": "Current Balance"
+  },
+  {
+   "fieldname": "section_break_oibu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "asset_breakdowns",
+   "fieldtype": "Table",
+   "options": "PF Asset Breakdown"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-10 12:33:26.181768",
+ "modified_by": "Administrator",
+ "module": "Personal Finance",
+ "name": "PF Account",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
